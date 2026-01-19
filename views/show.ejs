@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link href="/show.css" rel="stylesheet">
+</head>
+<body>
+    <h2>Applicant Profile</h2>
+    <p> Applicant ID: <span><%= post.id %></span></p>
+    <div class="user">
+        <p class="name"><%= post.username%> </p> 
+        <p class="content"> <%= post.content%></p>
+    </div>
+    <a href="http://localhost:3000/posts/" class="btn btn-back">Back</a>
+</body>
+</html>

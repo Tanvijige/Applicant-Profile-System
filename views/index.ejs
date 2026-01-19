@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Posts</title>
+    <link href="/style.css" rel="stylesheet" >
+</head>
+<body>
+    <h1> Post Profiles For the Job </h1>
+
+    <% for(let post of posts) { %>
+
+        <div>
+            <h3 class="applicantname">Applicant Name : <%= post.username%></h3>
+            <h3 class="description">Description : <%= post.content%></h3>
+
+            <div class="btn-group">
+                    <a href="http://localhost:3000/posts/<%= post.id %>" class="btn btn-view">See Details</a>
+                    <a href="http://localhost:3000/posts/<%= post.id  %>/edit" class="btn btn-edit">Edit Profile</a>
+                    <form method="post" action="/posts/<%=post.id%>?_method=DELETE">
+                            <button class="btn btn-delete">Delete Profile</button>
+                    </form>
+            </div>
+        </div>
+    <%}%><hr>
+    
+    <a href="/posts/new" class="btn btn-create">Create Profile</a>
+
+</body>
+</html>
